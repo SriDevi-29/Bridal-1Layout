@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Reference: 1000141663.jpg -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="home images/logo.png" alt="Beauty Logo">
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portofolio.html">Portfolio</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="user-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section Reference: 1000141709.jpg -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Quality Bridal Makeup & Hair Styling Services</h1>
+        <p>Certified Professionals To Cater Your Bridal Makeup & Hairstyling Needs</p>
+        <button class="btn-quote" id="requestQuoteBtn" >Request Quote <i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="hero-image">
+        <img src="home images/face2-removebg-preview.png" alt="Bridal Makeup Profile">
+    </div>
+</section>
+
+<!-- Services Grid Reference: 1000141710.jpg & 1000141711.jpg -->
+<section class="services-container">
+    <div class="services-grid">
+        <!-- Bridal Makeup -->
+        <div class="service-item bg-blue">
+            <div class="text-box">
+                <div class="line"></div>
+                <h2>BRIDAL MAKEUP</h2>
+                <button class="book-now" data-page="booking.html">BOOK NOW</button>
+            </div>
+        </div>
+        <div class="service-item img-box">
+            <img src="home images/bridel2.jpeg" alt="Bridal Service">
+        </div>
+
+        <!-- Party Makeup -->
+        <div class="service-item bg-blue">
+            <div class="text-box">
+                <div class="line"></div>
+                <h2>PARTY MAKEUP</h2>
+                <button class="book-now" data-page="booking.html">BOOK NOW</button>
+            </div>
+        </div>
+        <div class="service-item img-box">
+            <img src="home images/party w2.jpg" alt="Party Service">
+        </div>
+
+        <!-- Hair Styling -->
+        <div class="service-item img-box">
+            <img src="home images/hairst.jpg" alt="Hair Styling">
+        </div>
+        <div class="service-item bg-blue">
+            <div class="text-box">
+                <div class="line"></div>
+                <h2>HAIR STYLING</h2>
+                <button class="book-now" data-page="booking.html">BOOK NOW</button>
+            </div>
+        </div>
+
+        <!-- Saree Draping -->
+        <div class="service-item img-box">
+            <img src="home images/saree drap.jpg" alt="Saree Draping">
+        </div>
+        <div class="service-item bg-blue">
+            <div class="text-box">
+                <div class="line"></div>
+                <h2>SAREE DRAPING</h2>
+                <button class="book-now" data-page="booking.html">BOOK NOW</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- <script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Redirect for Request Quote button
+    const quoteBtn = document.getElementById('requestQuoteBtn');
+    if(quoteBtn) {
+        quoteBtn.addEventListener('click', () => {
+            window.location.href = 'quote-page.html';
+        });
+    }
+
+    // Redirect for all Book Now buttons
+    const bookButtons = document.querySelectorAll('.book-now');
+    bookButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const targetPage = button.getAttribute('data-page');
+            window.location.href = targetPage;
+        });
+    });
+});
+</script> -->
+
+<!-- Why Choose Us Section Reference: 1000141713.jpg -->
+<section class="why-choose-us">
+    <div class="wcu-container">
+        <div class="wcu-image">
+            <img src="home images/makeover-removebg-preview.png" alt="Makeup Artist at work">
+        </div>
+        <div class="wcu-content">
+            <h2>Why Choose Us ?</h2>
+            <ul>
+                <li>Industry Standard Quality Products</li>
+                <li>Bridal Makeup And Hairstyling Services Provided By Friendly Certified Professionals With Advanced Techniques</li>
+                <li>Certified Bridal Makeup And Hairstyling Professionals At Affordable Budgets</li>
+            </ul>
+        </div>
+    </div>
+</section>
+ 
+
+<!-- Packages Section with White Background Container -->
+<section class="packages-section">
+    <div class="packages-wrapper">
+        
+        <!-- Left Side Image -->
+        <div class="side-img">
+            <img src="home images/bueaty_pr2-removebg-preview.png" alt="Lipstick Texture">
+        </div>
+
+        <!-- Main White Card Container -->
+        <div class="white-card-container">
+            
+            <!-- Luxury Package (Inside White Card) -->
+            <div class="package-card teal-bg">
+                <h2>Bridal Makeup Luxury Package</h2>
+                <p class="tagline">Indulge In Bridal Elegance: Experience Our Luxury Makeup Package!</p>
+                <div class="white-line"></div>
+                <div class="info">
+                    <p class="time">8 Hr</p>
+                    <p class="price">Rs 25000 Negotiable</p>
+                </div>
+                <button class="request-btn" data-url="booking.html">Request To Book</button>
+            </div>
+
+            <!-- Premium Package (Inside White Card) -->
+            <div class="package-card teal-bg">
+                <h2>Bridal Makeup Premium Package</h2>
+                <p class="tagline">Indulge In Bridal Elegance: Experience Our Luxury Makeup Package!</p>
+                <div class="white-line"></div>
+                <div class="info">
+                    <p class="time">6 Hr</p>
+                    <p class="price">Rs 20000 Negotiable</p>
+                </div>
+                <button class="request-btn" data-url="booking.html">Request To Book</button>
+            </div>
+
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="side-img">
+            <img src="home images/bueaty_pr-removebg-preview.png" alt="Lipstick Product">
+        </div>
+
+    </div>
+</section>
+
+   
+<!-- Reviews Section Reference: 1000141729.jpg -->
+<section class="reviews-section">
+    <div class="reviews-wrapper">
+        
+        <!-- Overall Rating Card -->
+        <div class="review-card center-align">
+            <h3 class="rating-num">4.7</h3>
+            <div class="stars">★★★★★</div>
+            <h4>Google Overall Rating</h4>
+            <p class="brand-name">Booking Myna</p>
+        </div>
+
+        <!-- User Review 1 -->
+        <div class="review-card">
+            <div class="user-info">
+                <span class="user-icon m-bg">M</span>
+                <span class="user-name">Manoj Ponda</span>
+            </div>
+            <div class="stars red-stars">★★★★★</div>
+            <p class="review-text">Very Quick Response With Good Artist</p>
+        </div>
+
+        <!-- User Review 2 -->
+        <div class="review-card">
+            <div class="user-info">
+                <span class="user-icon s-bg">S</span>
+                <span class="user-name">Shanvi Sharav</span>
+            </div>
+            <div class="stars red-stars">★★★★★</div>
+            <p class="review-text">Very Quick Response With Good Artist</p>
+        </div>
+
+    </div>
+</section>
+
+    
+    <!-- Footer Reference: 1000141662.jpg -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Mission</a></li>
+                    <li><a href="#">Integrations</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Industries</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Other Links</h3>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cancellation and Refund</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h3>Contact Info</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad, Telangana 500034</p>
+                <p><i class="fa-solid fa-phone"></i> +91-869-011-0011</p>
+                <p><i class="fa-solid fa-envelope"></i> bookingmyna@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2008-2025 Makeover booking service. All Rights Reserved</p>
+            <div class="social-icons">
+                    <a href="https://www.instagram.com/" target="_blank" class="social-box ig"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter-lite.en.softonic.com/android" target="_blank" class="social-box twitter"><i class="fa-brands fa-twitter"></i></a>
+                     <a href="http://twitter.com/download" target="_blank" class="social-box xtwitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" class="social-box fb"><i class="fa-brands fa-facebook-f"></i></a>
+            
+            </div>
+        </div>
+    </footer>
+
+<script>
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Redirect for Request Quote button
+    const quoteBtn = document.getElementById('requestQuoteBtn');
+    if(quoteBtn) {
+        quoteBtn.addEventListener('click', () => {
+            window.location.href = 'booking.html';
+        });
+    }
+
+    // Redirect for all Book Now buttons
+    const bookButtons = document.querySelectorAll('.book-now');
+    bookButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const targetPage = button.getAttribute('data-page');
+            window.location.href = targetPage;
+        });
+    });
+});
+
+// Simple fade-in effect when user scrolls to Why Choose Us
+window.addEventListener('scroll', () => {
+    const section = document.querySelector('.why-choose-us');
+    const sectionPos = section.getBoundingClientRect().top;
+    const screenPos = window.innerHeight / 1.3;
+
+    if(sectionPos < screenPos) {
+        section.style.opacity = "1";
+        section.style.transform = "translateY(0)";
+    }
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const buttons = document.querySelectorAll('.request-btn');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const targetUrl = btn.getAttribute('data-url');
+            if (targetUrl) {
+                window.location.href = targetUrl; // Navigates to the new page
+            }
+        });
+    });
+});
+
+
+</script>
+
+</body>
+</html>

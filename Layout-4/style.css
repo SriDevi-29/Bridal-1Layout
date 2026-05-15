@@ -1,0 +1,526 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+/* Header Styles - 1000141663.jpg */
+.main-header {
+    background: linear-gradient(to bottom, #2d1b33, #3d2444);
+    padding: 28px 5%;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 70px; /* Adjust based on your logo image size */
+    width: 180%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-bar {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    width: 270px;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+}
+
+.search-bar input::placeholder {
+    color: #ccc;
+}
+
+.search-bar i {
+    color: #333;
+}
+
+.user-icon i {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    background-color: #e441c9; /* Light Purple Background from 1000141709.jpg */
+    height: 300px;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    padding-left: 5%;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    color: white;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+.btn-quote {
+    background-color:#61045c;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero-image {
+    flex: 1;
+    height: 100%;
+}
+
+.hero-image img {
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Services Grid - Reference 1000141710.jpg */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 60px;
+    gap: 5px;
+    
+}
+
+.service-item {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+   
+    
+}
+
+.bg-blue {
+    background-color: #b2ebf2; /* Light Blue tint from 1000141710.jpg */
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-box h2 {
+    font-size: 24px;
+    color: #333;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.line {
+    width: 40px;
+    height: 3px;
+    background-color: #333;
+    margin: 0 auto 15px auto;
+}
+
+.book-now {
+    background-color: lightgrey;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.book-now:hover {
+    background-color: #f0f0f0;
+}
+
+
+.why-choose-us {
+    width: 85%;            /* Side gap-kaga 85% width */
+    margin: 0 auto 60px;   /* Center-la veika margin: auto, footer gap-ku 60px margin-bottom */
+    background-color: #eb86d4; /* Image-la irukura pinkish background color */
+    border-radius: 20px;   /* Image-la irukura mari rounded corners */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.wcu-container {
+    display: flex;
+    width: 100%;
+}
+
+.wcu-image {
+    flex: 1;
+    height: 400px; /* Adjust height to match your design */
+}
+
+.wcu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.wcu-content {
+    flex: 1.5;
+    padding: 40px 60px;
+    color: #333;
+}
+
+.wcu-content h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: bolder;
+    text-align: center; /* Image-la title center-la iruku */
+}
+
+.wcu-content ul {
+    list-style: none; /* Default bullets remove panni custom bullets use pannalam */
+}
+
+.wcu-content ul li {
+    font-weight: black;
+    font-size: 24px;
+    margin-bottom: 20px;
+    line-height: 1;
+    position: relative;
+    padding-left: 25px;
+}
+
+/* Bullets matching the image style */
+.wcu-content ul li::before {
+    content: "•";
+    color: #333;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 22px;
+}
+
+
+.packages-section {
+    background-color: #f8ddf1; /* Outer greyish background */
+    padding: 60px 0;
+    width: 100%;
+    
+}
+
+.packages-wrapper {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.side-img {
+    flex: 0 0 260px; /* Side images size */
+}
+
+.side-img img {
+    width: 100%;
+    height: auto;
+}
+
+/* The White Card that holds both packages */
+.white-card-container {
+    background-color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    flex: 1;
+    max-width: 650px;
+    min-height: 850px;
+}
+
+/* Individual Teal Cards inside the White Card */
+.package-card.teal-bg {
+    background-color: skyblue; /* Exact Teal color */
+    padding: 30px;
+    color: #1a2a3a;
+    width: 550px;
+    min-height: 350px;
+    
+   
+}
+
+.package-card h2 {
+    font-size: 30px;
+    font-weight: bolder;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    font-weight: black;
+    font-size: 20px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.white-line {
+    width: 100%;
+    height: 1.5px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+.info .time .price {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.request-btn {
+    background-color: #e0e0e0;
+    border: none;
+    padding: 20px 25px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 2px;
+}
+
+.request-btn:hover {
+    background-color: #d4d4d4;
+}
+
+/* Reviews Section - Reference 1000141729.jpg */
+.reviews-section {
+    background-color: #f8ddf1 ; /* Background matching the package section */
+    padding: 40px 0 80px;      /* Bottom 80px gap before footer */
+    width: 100%;
+    
+}
+
+.reviews-wrapper {
+    width: 85%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background-color: #f5f5f5; /* Off-white card color */
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    min-height: 300px;
+}
+
+/* Overall Rating Styling */
+.center-align {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.rating-num {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stars {
+    color: #ff9800; /* Gold/Orange stars */
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.red-stars {
+    color: #ff9800; /* Reddish stars from image */
+}
+
+.review-card h4 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #0e0c0c;
+}
+
+.brand-name {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* User Info Styling */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.user-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.m-bg { background-color: #4285f4; } /* Blue icon */
+.s-bg { background-color: #4285f4; } /* Blue icon */
+
+.user-name {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.review-text {
+    font-size: 24px;
+    line-height: 1.2;
+    color: #0a0909;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer Styles - 1000141662.jpg */
+.main-footer {
+    background: linear-gradient(to bottom, #3d2444, #2d1b33);
+    color: #d1d1d1;
+    padding: 50px 8% 20px 8%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-col h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: #d1d1d1;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer-col ul li a:hover {
+    color: white;
+}
+
+.contact-info p {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.contact-info i {
+    margin-top: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
